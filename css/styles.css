@@ -1,0 +1,136 @@
+:root {
+    --primary-yellow: hsl(47, 88%, 63%);
+    --white: hsl(0, 0%, 100%);
+    --gray-500: hsl(0, 0%, 42%);
+    --gray-950: hsl(0, 0%, 7%);
+
+    --fw-medium: 500;
+    --fw-extra-bold: 800;
+}
+
+*, ::after, ::before {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Figtree', sans-serif;
+    font-size: 1rem;
+    background-color: var(--primary-yellow);
+    color: var(--gray-950);
+
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+h1 {
+    font-size: 1.25em;
+}
+
+.card {
+    background-color: var(--white);
+    border: 1px solid var(--gray-950);
+    width: 100%;
+    max-width: 327px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5em;
+    padding: 1.5em 1.5em;
+    
+    box-shadow : 8px 8px 0px 0px var(--gray-950); 
+    transition: box-shadow 0.2s ease-in-out;
+
+    
+
+}
+
+main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+}
+
+.card-image img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.attribution {
+
+    padding: 1rem 0;
+    text-align: center;
+}
+
+.content {
+    display: flex; 
+    flex-direction: column;
+    gap: 0.75em;
+}
+
+footer img {
+    width: 32px;
+    height: 32px;
+}
+
+.author-name {
+    font-style: normal;
+
+}
+
+.author-name a {
+    font-weight: var(--fw-extra-bold);
+    text-decoration: none;
+    color: var(--gray-950);
+}
+
+h1:hover {
+    
+    color: var(--primary-yellow);
+    cursor: pointer;
+    
+}
+
+h1 {
+    font-size: 1.25rem;
+    transition: color 0.2s ease-in-out;
+}
+
+.card:has(h1:hover) {
+    box-shadow: 16px 16px 0px 0px var(--gray-950);
+}
+
+.author-info {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.category p:first-child{
+    background-color: var(--primary-yellow);
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 4px;
+    color:var(--gray-950);
+    font-weight: var(--fw-extra-bold);
+    font-size: 14px;
+}
+
+@media (min-width: 600px) {
+    .card {
+        max-width: 384px; 
+    }
+}
+
+@media (min-width: 600px) {
+    h1 {
+        font-size: 1.5rem; /* Taille desktop (environ 24px) si Figma le demande */
+    }
+}
+
